@@ -8,9 +8,9 @@ That and stuff to do with databases.
 
 My main languages are C#, Java, C++, and SQL. My favorite tools are Git, and google docs.
 
-My favorite current project is [Collectathon](https://github.com/auberonedu/collectathon "Where I worked with a partner to experiment with creating a working GBA game!")
+My favorite current project is [MicroJamC24](https://github.com/auberonedu/collectathon "Where I worked with a partner to experiment with creating a working GBA game!")
 
-My second favorite project is [Trades Job Board](https://github.com/CMBCoding/Trades-Job-Board "Where my team and I are working on a website for a client!")
+My second favorite project is [Trades Job Board](https://github.com/CMBCoding/Trades-Job-Board "Where my entire class worked together to create a Game Boy Advanced game!")
 
 You can reach me via my [LinkedIn](https://www.linkedin.com/in/campbellrex/).
 
